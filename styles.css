@@ -1,0 +1,33 @@
+/* Custom Styles for Scratch Page */
+body {
+    background-color: #e9ecef; /* Custom background color */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Custom font family */
+    color: #2c3e50; /* Custom font color */
+    margin: 0;
+}
+
+.main-container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.header-box {
+    background-color: #002e5d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.content-block {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.nav-link-box {
+    text-align: right;
+    padding: 10px;
+}
